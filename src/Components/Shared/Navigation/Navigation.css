@@ -1,0 +1,19 @@
+.Navigation {
+    height: 46px;
+    background-color: #2e2e2e;
+    box-shadow: 0 1px 5px 2px rgba(0, 0, 0, 0.15);
+}
+.Navigation .ant-menu {
+    background-color: #2e2e2e;
+    color: white;
+    margin: 0 -15px;
+}
+.Navigation .ant-menu-item {
+    width: 234px;
+    background-color: #2e2e2e;
+    color: white;
+}
+/* Thêm hiệu ứng hover */
+.Navigation .ant-menu-item:hover {
+    color: #1677ff !important;
+}
